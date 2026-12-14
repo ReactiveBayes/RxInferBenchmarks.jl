@@ -1,0 +1,1286 @@
+{
+    "runs": [
+        {
+            "commit": "03225f8",
+            "processes": 3,
+            "timestamp_utc": "2026-12-14T06:02:16Z"
+        }
+    ],
+    "schema_version": 2,
+    "fingerprint": "6c3d7012da25456001b17a2d8c6c475c4a5cdce6889e946c5fbe650771ffcd27",
+    "hardware_id": "github-actions-ubuntu",
+    "environment": {
+        "cpu_threads": 4,
+        "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+        "dependencies": {
+            "Static": "1.4.6",
+            "MetaGraphsNext": "0.7.5",
+            "StatsAPI": "1.8.0",
+            "AliasTables": "1.1.3",
+            "FunctionMaps": "0.1.2",
+            "PositiveFactorizations": "0.2.4",
+            "p7zip_jll": "17.8.5+0",
+            "DiffRules": "1.18.1",
+            "MozillaCACerts_jll": "2026.12.3",
+            "ExponentialFamily": "2.9.3",
+            "GaussianCouplingMessagePassingRules": "1.0.0",
+            "StandardMessagePassingRules": "1.1.2",
+            "SpecialFunctions": "2.9.2",
+            "FileWatching": "1.11.0",
+            "StatsFuns": "2.3.1",
+            "ForwardDiff": "1.5.1",
+            "StaticArrays": "1.9.26",
+            "DataStructures": "0.19.7",
+            "CompositeTypes": "0.1.4",
+            "BlockArrays": "1.11.0",
+            "StructTypes": "1.11.1",
+            "DeltaMessagePassingRules": "1.5.0",
+            "Distributions": "0.25.136",
+            "InteractiveUtils": "1.11.0",
+            "LibCURL": "1.0.0",
+            "GraphPPL": "4.9.0",
+            "Graphs": "1.15.0",
+            "MatrixCorrectionTools": "1.2.0",
+            "LibSSH2_jll": "1.11.104+0",
+            "Parsers": "2.8.11",
+            "Profile": "1.11.0",
+            "Rmath_jll": "0.5.2+0",
+            "ArgTools": "1.1.2",
+            "LibCURL_jll": "8.23.0+0",
+            "ProgressMeter": "1.13.0",
+            "CommonSolve": "0.2.14",
+            "HashArrayMappedTries": "0.2.0",
+            "BayesBase": "1.7.0",
+            "Requires": "1.3.1",
+            "SuiteSparse_jll": "7.10.1+0",
+            "Compat": "4.18.1",
+            "GCVMessagePassingRules": "1.0.1",
+            "MessagePassingRulesBase": "1.2.0",
+            "OpenSSL_jll": "3.5.10+0",
+            "Missings": "1.2.1",
+            "JuliaSyntaxHighlighting": "1.12.0",
+            "Dates": "1.11.0",
+            "IfElse": "0.1.1",
+            "IrrationalConstants": "0.2.7",
+            "SuiteSparse": "stdlib",
+            "Unrolled": "0.1.5",
+            "Sockets": "1.11.0",
+            "KalmanModel": "0.1.0",
+            "Statistics": "1.11.5",
+            "AutoregressiveMessagePassingRules": "1.0.0",
+            "LibGit2": "1.11.0",
+            "Mmap": "1.11.0",
+            "CodecZlib": "0.7.9",
+            "MacroTools": "0.5.17",
+            "Random": "1.11.0",
+            "SortingAlgorithms": "1.2.3",
+            "Pkg": "1.13.0",
+            "JSON": "1.13.4",
+            "MessagePassingRulesApproximations": "1.1.0",
+            "Preferences": "1.6.1",
+            "Libdl": "1.11.0",
+            "PDMats": "0.11.41",
+            "DomainSets": "0.8.3",
+            "Zlib_jll": "1.4.0+0",
+            "libblastrampoline_jll": "5.15.0+0",
+            "SoftDotMessagePassingRules": "1.0.0",
+            "Markdown": "1.11.0",
+            "IIDNormalModel": "0.1.0",
+            "ConstructionBase": "1.6.1",
+            "DiffResults": "1.1.0",
+            "OpenLibm_jll": "0.8.7+0",
+            "StructUtils": "2.12.1",
+            "CompositionsBase": "0.1.2",
+            "LinearAlgebra": "1.13.0",
+            "DiscreteTransitionMessagePassingRules": "1.0.0",
+            "JSON3": "1.14.4",
+            "UUIDs": "1.11.0",
+            "ReactiveMP": "7.1.1",
+            "IntervalSets": "0.7.15",
+            "InverseFunctions": "0.1.18",
+            "ScopedValues": "1.6.2",
+            "ChunkCodecCore": "1.0.2",
+            "Serialization": "1.11.0",
+            "TOML": "1.0.3",
+            "RxInfer": "6.2.0",
+            "Test": "1.11.0",
+            "FastCholesky": "1.5.1",
+            "HTTP": "2.17.1",
+            "Unicode": "1.11.0",
+            "ArrayLayouts": "1.16.2",
+            "Base64": "1.11.0",
+            "Reexport": "1.2.2",
+            "SciMLPublic": "1.3.0",
+            "Gamma": "1.2.2",
+            "HCubature": "1.8.0",
+            "OpenSpecFun_jll": "0.5.6+0",
+            "BenchmarkTools": "1.8.0",
+            "StaticArraysCore": "1.4.5",
+            "ChunkCodecLibZstd": "1.0.0",
+            "PrecompileTools": "1.4.0",
+            "SparseArrays": "1.13.0",
+            "TranscodingStreams": "0.11.3",
+            "NaNMath": "1.1.5",
+            "Artifacts": "1.11.0",
+            "Dictionaries": "0.4.7",
+            "OpenBLAS_jll": "0.3.30+1",
+            "Downloads": "1.7.0",
+            "Printf": "1.11.0",
+            "StableRNGs": "1.1.0",
+            "LinearRegressionModel": "0.1.0",
+            "StatsBase": "0.34.14",
+            "SimpleTraits": "0.9.6",
+            "CommonSubexpressions": "0.3.1",
+            "LogExpFunctions": "1.0.6",
+            "Tar": "1.10.0",
+            "Rmath": "0.9.0",
+            "BitSetTuples": "1.1.5",
+            "ExpectationApproximations": "1.2.0",
+            "NetworkOptions": "1.3.0",
+            "CoinTossModel": "0.1.0",
+            "Combinatorics": "1.1.0",
+            "Inflate": "0.1.5",
+            "Roots": "3.0.16",
+            "nghttp2_jll": "1.70.0+0",
+            "Accessors": "0.1.46",
+            "Rocket": "1.11.0",
+            "JLD2": "0.6.7",
+            "PtrArrays": "1.4.0",
+            "OrderedCollections": "2.0.3",
+            "ChunkCodecLibZlib": "1.1.0",
+            "TupleTools": "1.6.2",
+            "LibGit2_jll": "1.9.7+0",
+            "FillArrays": "1.19.0",
+            "NamedTupleTools": "0.14.3",
+            "TinyHugeNumbers": "1.0.4",
+            "Logging": "1.11.0",
+            "JLLWrappers": "1.8.0",
+            "URIs": "1.7.3",
+            "HypergeometricFunctions": "0.3.31",
+            "CommonWorldInvalidations": "1.2.2",
+            "DocStringExtensions": "0.10.2",
+            "SHA": "1.0.0",
+            "Zstd_jll": "1.6.0+1",
+            "GaussianMixtureModel": "0.1.0",
+            "FileIO": "1.20.0",
+            "CompilerSupportLibraries_jll": "1.5.5+2",
+            "ArnoldiMethod": "0.4.0",
+            "DataAPI": "1.16.0",
+            "Reseau": "1.7.2",
+            "StyledStrings": "1.11.0",
+            "EnumX": "1.0.7",
+            "PCRE2_jll": "10.49.1+0",
+            "Indexing": "1.1.1",
+            "QuadGK": "2.11.3"
+        },
+        "hardware_id": "github-actions-ubuntu",
+        "rxinfer_version": "6.2.0",
+        "total_memory_bytes": 16463388672,
+        "arch": "x86_64",
+        "os": "linux",
+        "julia_version": "1.13.5"
+    },
+    "first_seen_utc": "2026-12-14T06:02:16Z",
+    "last_seen_utc": "2026-12-14T06:02:16Z",
+    "experiments": [
+        {
+            "scenarios": [
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            1289352,
+                            1289352,
+                            1289352
+                        ],
+                        "model_creation_ms": [
+                            0.996133,
+                            1.007746,
+                            0.993213
+                        ],
+                        "warm_run_median_ms": [
+                            1.0573,
+                            1.079164,
+                            1.07813
+                        ],
+                        "warm_run_min_ms": [
+                            1.041285,
+                            1.044206,
+                            1.037192
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            3403.992726,
+                            3357.156716,
+                            3364.8904439999997
+                        ],
+                        "iteration_median_ms": [
+                            0.040459,
+                            0.041409,
+                            0.042087
+                        ],
+                        "ttfx_ms": [
+                            5512.016863,
+                            5422.379122,
+                            5419.448280999999
+                        ],
+                        "allocations": [
+                            26835,
+                            26835,
+                            26835
+                        ]
+                    },
+                    "scenario_id": "n=100__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 100,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            12055896,
+                            12055896,
+                            12055896
+                        ],
+                        "model_creation_ms": [
+                            11.287969,
+                            11.432037,
+                            11.41966
+                        ],
+                        "warm_run_median_ms": [
+                            9.397815,
+                            9.5124265,
+                            9.5627575
+                        ],
+                        "warm_run_min_ms": [
+                            9.094183,
+                            9.219606,
+                            9.208319
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            3380.63605,
+                            3382.239636,
+                            3383.49146
+                        ],
+                        "iteration_median_ms": [
+                            0.311412,
+                            0.316769,
+                            0.314429
+                        ],
+                        "ttfx_ms": [
+                            5419.331768,
+                            5451.204201,
+                            5445.373946
+                        ],
+                        "allocations": [
+                            263674,
+                            263674,
+                            263674
+                        ]
+                    },
+                    "scenario_id": "n=1000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            121960344,
+                            121960344,
+                            121960344
+                        ],
+                        "model_creation_ms": [
+                            214.415626,
+                            129.271747,
+                            164.377196
+                        ],
+                        "warm_run_median_ms": [
+                            170.406519,
+                            172.975676,
+                            160.839868
+                        ],
+                        "warm_run_min_ms": [
+                            137.6053,
+                            137.10927,
+                            131.021449
+                        ],
+                        "gc_time_ms": [
+                            38.751228,
+                            44.03228,
+                            35.975351
+                        ],
+                        "cold_run_ms": [
+                            3610.19659,
+                            3623.5177529999996,
+                            3600.512448
+                        ],
+                        "iteration_median_ms": [
+                            3.544673,
+                            6.485802,
+                            3.537011
+                        ],
+                        "ttfx_ms": [
+                            5650.7276950000005,
+                            5672.011094,
+                            5661.170123
+                        ],
+                        "allocations": [
+                            2627861,
+                            2627861,
+                            2627861
+                        ]
+                    },
+                    "scenario_id": "n=10000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 10000,
+                        "seed": 42
+                    }
+                }
+            ],
+            "experiment_id": "basic/coin_toss"
+        },
+        {
+            "scenarios": [
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            4533496,
+                            4533496,
+                            4533496
+                        ],
+                        "model_creation_ms": [
+                            1.65561,
+                            1.743971,
+                            1.700041
+                        ],
+                        "warm_run_median_ms": [
+                            3.484627,
+                            3.46769,
+                            3.6474195
+                        ],
+                        "warm_run_min_ms": [
+                            3.388681,
+                            3.407574,
+                            3.459913
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            5936.749664,
+                            5934.621958,
+                            5942.1516790000005
+                        ],
+                        "iteration_median_ms": [
+                            0.061071,
+                            0.0628,
+                            0.0621
+                        ],
+                        "ttfx_ms": [
+                            7970.179025,
+                            7946.11804,
+                            7957.290105
+                        ],
+                        "allocations": [
+                            90790,
+                            90790,
+                            90790
+                        ]
+                    },
+                    "scenario_id": "n=100__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 100,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            43993960,
+                            43993960,
+                            43993960
+                        ],
+                        "model_creation_ms": [
+                            15.297717,
+                            16.21901,
+                            15.348928
+                        ],
+                        "warm_run_median_ms": [
+                            35.3986085,
+                            35.155112,
+                            35.7007855
+                        ],
+                        "warm_run_min_ms": [
+                            34.058058,
+                            33.961831,
+                            34.279266
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            5999.562446999999,
+                            6062.083777,
+                            6049.703691000001
+                        ],
+                        "iteration_median_ms": [
+                            0.765636,
+                            0.865972,
+                            0.729567
+                        ],
+                        "ttfx_ms": [
+                            8039.283033000001,
+                            8072.3073,
+                            8090.272987
+                        ],
+                        "allocations": [
+                            886351,
+                            886351,
+                            886351
+                        ]
+                    },
+                    "scenario_id": "n=1000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            436530488,
+                            436530488,
+                            436530488
+                        ],
+                        "model_creation_ms": [
+                            279.462952,
+                            368.277417,
+                            388.02652
+                        ],
+                        "warm_run_median_ms": [
+                            810.0325485,
+                            808.0817925,
+                            739.086465
+                        ],
+                        "warm_run_min_ms": [
+                            603.558,
+                            607.404405,
+                            590.689051
+                        ],
+                        "gc_time_ms": [
+                            293.8975795,
+                            295.7747605,
+                            236.371358
+                        ],
+                        "cold_run_ms": [
+                            7091.940214,
+                            7112.965905,
+                            6946.200008
+                        ],
+                        "iteration_median_ms": [
+                            10.102306,
+                            9.841694,
+                            12.406758
+                        ],
+                        "ttfx_ms": [
+                            9206.507031000001,
+                            9194.490983,
+                            8962.734664
+                        ],
+                        "allocations": [
+                            8839859,
+                            8839859,
+                            8839859
+                        ]
+                    },
+                    "scenario_id": "n=10000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 10000,
+                        "seed": 42
+                    }
+                }
+            ],
+            "experiment_id": "basic/iid_normal"
+        },
+        {
+            "scenarios": [
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            1409888,
+                            1409888,
+                            1409888
+                        ],
+                        "model_creation_ms": [
+                            0.269118,
+                            0.2591,
+                            0.25786
+                        ],
+                        "warm_run_median_ms": [
+                            1.516043,
+                            1.5324065,
+                            1.528802
+                        ],
+                        "warm_run_min_ms": [
+                            1.492871,
+                            1.490791,
+                            1.483803
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "autostart_ms": [
+                            1.181656,
+                            1.167328,
+                            1.238769
+                        ],
+                        "cold_run_ms": [
+                            11022.56008,
+                            11057.441017000001,
+                            11051.716156999999
+                        ],
+                        "iteration_median_ms": [
+                            0.009006,
+                            0.009038,
+                            0.0096175
+                        ],
+                        "ttfx_ms": [
+                            13061.655116,
+                            13123.927753,
+                            13134.678698
+                        ],
+                        "allocations": [
+                            28398,
+                            28398,
+                            28398
+                        ]
+                    },
+                    "scenario_id": "mode=filtering__n=100__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 100,
+                        "mode": "filtering",
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            13282320,
+                            13282320,
+                            13282320
+                        ],
+                        "model_creation_ms": [
+                            8.353938,
+                            8.357338,
+                            8.590824
+                        ],
+                        "warm_run_median_ms": [
+                            15.0407975,
+                            15.3709335,
+                            15.4838655
+                        ],
+                        "warm_run_min_ms": [
+                            14.80793,
+                            14.674573,
+                            14.844165
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            15970.027324,
+                            15980.468221000001,
+                            16085.817804000002
+                        ],
+                        "iteration_median_ms": [
+                            2.943873,
+                            2.862098,
+                            2.669174
+                        ],
+                        "ttfx_ms": [
+                            18009.861709999997,
+                            18036.848736,
+                            18166.111492000004
+                        ],
+                        "allocations": [
+                            269922,
+                            269922,
+                            269922
+                        ]
+                    },
+                    "scenario_id": "mode=smoothing__n=100__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 100,
+                        "mode": "smoothing",
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            12851576,
+                            12851576,
+                            12851576
+                        ],
+                        "model_creation_ms": [
+                            0.301898,
+                            0.272559,
+                            0.331689
+                        ],
+                        "warm_run_median_ms": [
+                            11.9260035,
+                            11.6132325,
+                            11.904176
+                        ],
+                        "warm_run_min_ms": [
+                            11.700598,
+                            11.546741,
+                            11.788301
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "autostart_ms": [
+                            10.250012,
+                            10.474079,
+                            10.252458
+                        ],
+                        "cold_run_ms": [
+                            11078.987555,
+                            11119.882232,
+                            11257.290652
+                        ],
+                        "iteration_median_ms": [
+                            0.00907,
+                            0.009262,
+                            0.009027
+                        ],
+                        "ttfx_ms": [
+                            13167.052093999999,
+                            13184.258917000001,
+                            13340.744248
+                        ],
+                        "allocations": [
+                            259785,
+                            259785,
+                            259785
+                        ]
+                    },
+                    "scenario_id": "mode=filtering__n=1000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 1000,
+                        "mode": "filtering",
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            133757912,
+                            133757912,
+                            133757912
+                        ],
+                        "model_creation_ms": [
+                            124.458759,
+                            106.003505,
+                            111.710785
+                        ],
+                        "warm_run_median_ms": [
+                            219.6004745,
+                            177.0499145,
+                            193.715485
+                        ],
+                        "warm_run_min_ms": [
+                            203.395507,
+                            172.244515,
+                            177.88747
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            16965.70166,
+                            16158.520575,
+                            16190.575183
+                        ],
+                        "iteration_median_ms": [
+                            39.265937,
+                            30.868448,
+                            36.292909
+                        ],
+                        "ttfx_ms": [
+                            19084.871945,
+                            18238.282265,
+                            18149.181855
+                        ],
+                        "allocations": [
+                            2698828,
+                            2698828,
+                            2698828
+                        ]
+                    },
+                    "scenario_id": "mode=smoothing__n=1000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 1000,
+                        "mode": "smoothing",
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            127403576,
+                            127403576,
+                            127403576
+                        ],
+                        "model_creation_ms": [
+                            0.370326,
+                            0.356888,
+                            0.335386
+                        ],
+                        "warm_run_median_ms": [
+                            130.5977515,
+                            132.03829,
+                            134.273008
+                        ],
+                        "warm_run_min_ms": [
+                            112.859791,
+                            114.722915,
+                            113.685412
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "autostart_ms": [
+                            152.359367,
+                            110.625628,
+                            102.670515
+                        ],
+                        "cold_run_ms": [
+                            11008.405874,
+                            10873.206674000001,
+                            10945.438659000001
+                        ],
+                        "iteration_median_ms": [
+                            0.00916,
+                            0.009267,
+                            0.009185
+                        ],
+                        "ttfx_ms": [
+                            13024.338018999999,
+                            12841.034439000001,
+                            12913.972975
+                        ],
+                        "allocations": [
+                            2581785,
+                            2581785,
+                            2581785
+                        ]
+                    },
+                    "scenario_id": "mode=filtering__n=10000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 10000,
+                        "mode": "filtering",
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            1296442424,
+                            1296442424,
+                            1296442424
+                        ],
+                        "model_creation_ms": [
+                            1316.05092,
+                            1641.456186,
+                            1283.118726
+                        ],
+                        "warm_run_median_ms": [
+                            3785.2004565,
+                            3106.054565,
+                            3631.940144
+                        ],
+                        "warm_run_min_ms": [
+                            2513.72348,
+                            2554.265631,
+                            2541.957044
+                        ],
+                        "gc_time_ms": [
+                            1274.97051,
+                            496.790483,
+                            1150.3334255
+                        ],
+                        "cold_run_ms": [
+                            21436.007836999997,
+                            21799.283597999998,
+                            21413.317498
+                        ],
+                        "iteration_median_ms": [
+                            465.969966,
+                            515.877384,
+                            505.142176
+                        ],
+                        "ttfx_ms": [
+                            23417.900695999997,
+                            23799.488462999998,
+                            23394.437718
+                        ],
+                        "allocations": [
+                            26967674,
+                            26967674,
+                            26967674
+                        ]
+                    },
+                    "scenario_id": "mode=smoothing__n=10000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 10000,
+                        "mode": "smoothing",
+                        "seed": 42
+                    }
+                }
+            ],
+            "experiment_id": "basic/kalman"
+        },
+        {
+            "scenarios": [
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            21436880,
+                            21436880,
+                            21436880
+                        ],
+                        "model_creation_ms": [
+                            7.032789,
+                            7.207937,
+                            7.248314
+                        ],
+                        "warm_run_median_ms": [
+                            29.5440885,
+                            29.3024515,
+                            29.126941
+                        ],
+                        "warm_run_min_ms": [
+                            28.543254,
+                            28.100076,
+                            28.396553
+                        ],
+                        "gc_time_ms": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "cold_run_ms": [
+                            12662.722092999998,
+                            12709.335142,
+                            12720.597336
+                        ],
+                        "iteration_median_ms": [
+                            1.262115,
+                            1.2849345,
+                            1.283902
+                        ],
+                        "ttfx_ms": [
+                            14661.240348,
+                            14735.911893,
+                            14733.616987000001
+                        ],
+                        "allocations": [
+                            425022,
+                            425022,
+                            425022
+                        ]
+                    },
+                    "scenario_id": "n=100__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 100,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            210875640,
+                            210875640,
+                            210875640
+                        ],
+                        "model_creation_ms": [
+                            100.787543,
+                            75.938904,
+                            74.688552
+                        ],
+                        "warm_run_median_ms": [
+                            460.081983,
+                            376.484603,
+                            404.736534
+                        ],
+                        "warm_run_min_ms": [
+                            331.908336,
+                            349.839689,
+                            328.950611
+                        ],
+                        "gc_time_ms": [
+                            92.3488625,
+                            60.8747835,
+                            64.3721555
+                        ],
+                        "cold_run_ms": [
+                            13536.306322,
+                            13552.213834,
+                            13548.601165999999
+                        ],
+                        "iteration_median_ms": [
+                            12.791278,
+                            10.783408,
+                            11.9113085
+                        ],
+                        "ttfx_ms": [
+                            15576.440858,
+                            15662.668879,
+                            15631.274549999998
+                        ],
+                        "allocations": [
+                            4233723,
+                            4233723,
+                            4233723
+                        ]
+                    },
+                    "scenario_id": "n=1000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            2119280952,
+                            2119280952,
+                            2119280952
+                        ],
+                        "model_creation_ms": [
+                            947.970505,
+                            886.688969,
+                            908.001507
+                        ],
+                        "warm_run_median_ms": [
+                            9770.773912,
+                            9913.677434,
+                            9658.139787
+                        ],
+                        "warm_run_min_ms": [
+                            8755.285556,
+                            8656.626556,
+                            8382.224998
+                        ],
+                        "gc_time_ms": [
+                            3009.296225,
+                            3049.885636,
+                            3052.767383
+                        ],
+                        "cold_run_ms": [
+                            23655.917153000002,
+                            23628.426672999998,
+                            22882.066178999998
+                        ],
+                        "iteration_median_ms": [
+                            281.921382,
+                            282.1817155,
+                            281.607866
+                        ],
+                        "ttfx_ms": [
+                            25755.119507,
+                            25716.770043,
+                            24967.79402
+                        ],
+                        "allocations": [
+                            42350301,
+                            42350301,
+                            42350301
+                        ]
+                    },
+                    "scenario_id": "n=10000__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n": 10000,
+                        "seed": 42
+                    }
+                }
+            ],
+            "experiment_id": "basic/linear_regression"
+        },
+        {
+            "scenarios": [
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            172092000,
+                            172092000,
+                            172092000
+                        ],
+                        "model_creation_ms": [
+                            104.289889,
+                            104.903877,
+                            57.984576
+                        ],
+                        "warm_run_median_ms": [
+                            267.3454825,
+                            268.2858745,
+                            273.927394
+                        ],
+                        "warm_run_min_ms": [
+                            241.114436,
+                            246.191223,
+                            239.976855
+                        ],
+                        "gc_time_ms": [
+                            16.8011385,
+                            16.7312995,
+                            25.7602305
+                        ],
+                        "cold_run_ms": [
+                            15789.621588999998,
+                            16007.996802000001,
+                            15794.55608
+                        ],
+                        "iteration_median_ms": [
+                            7.314053,
+                            7.344134,
+                            6.998724
+                        ],
+                        "ttfx_ms": [
+                            17802.266817,
+                            18038.881651,
+                            17845.847056
+                        ],
+                        "allocations": [
+                            3570321,
+                            3570321,
+                            3570321
+                        ]
+                    },
+                    "scenario_id": "dimension=1__n=1000__n_components=2__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n_components": 2,
+                        "dimension": 1,
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            511536776,
+                            511536776,
+                            511536776
+                        ],
+                        "model_creation_ms": [
+                            66.239389,
+                            64.085333,
+                            60.566012
+                        ],
+                        "warm_run_median_ms": [
+                            892.1415255,
+                            899.589878,
+                            893.721095
+                        ],
+                        "warm_run_min_ms": [
+                            786.687891,
+                            779.439982,
+                            794.109172
+                        ],
+                        "gc_time_ms": [
+                            180.9598265,
+                            190.1018945,
+                            185.826663
+                        ],
+                        "cold_run_ms": [
+                            18906.697220000002,
+                            18827.188884000003,
+                            19151.004806
+                        ],
+                        "iteration_median_ms": [
+                            27.385757,
+                            27.039924,
+                            27.000511
+                        ],
+                        "ttfx_ms": [
+                            20878.786471000003,
+                            20803.39755,
+                            21186.578465
+                        ],
+                        "allocations": [
+                            6675064,
+                            6675064,
+                            6675064
+                        ]
+                    },
+                    "scenario_id": "dimension=5__n=1000__n_components=2__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n_components": 2,
+                        "dimension": 5,
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            210716664,
+                            210716664,
+                            210716664
+                        ],
+                        "model_creation_ms": [
+                            100.489878,
+                            66.344658,
+                            94.009184
+                        ],
+                        "warm_run_median_ms": [
+                            355.5464185,
+                            376.376963,
+                            370.968768
+                        ],
+                        "warm_run_min_ms": [
+                            312.360112,
+                            315.900089,
+                            320.188779
+                        ],
+                        "gc_time_ms": [
+                            39.707294,
+                            54.4070065,
+                            48.1234345
+                        ],
+                        "cold_run_ms": [
+                            16635.142436,
+                            16747.478027,
+                            17005.759142
+                        ],
+                        "iteration_median_ms": [
+                            9.835616,
+                            10.067155,
+                            9.772349
+                        ],
+                        "ttfx_ms": [
+                            18591.289364999997,
+                            18740.819445,
+                            19055.39495
+                        ],
+                        "allocations": [
+                            4262799,
+                            4262799,
+                            4262799
+                        ]
+                    },
+                    "scenario_id": "dimension=1__n=1000__n_components=3__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n_components": 3,
+                        "dimension": 1,
+                        "n": 1000,
+                        "seed": 42
+                    }
+                },
+                {
+                    "samples": {
+                        "allocated_bytes": [
+                            719369224,
+                            719369224,
+                            719369224
+                        ],
+                        "model_creation_ms": [
+                            68.251185,
+                            66.289371,
+                            77.512633
+                        ],
+                        "warm_run_median_ms": [
+                            1365.503923,
+                            1364.870013,
+                            1365.8482595
+                        ],
+                        "warm_run_min_ms": [
+                            1222.420787,
+                            1246.742518,
+                            1253.221778
+                        ],
+                        "gc_time_ms": [
+                            274.8097075,
+                            274.09302,
+                            279.675786
+                        ],
+                        "cold_run_ms": [
+                            20743.545386,
+                            20379.138501,
+                            20710.444228
+                        ],
+                        "iteration_median_ms": [
+                            38.991191,
+                            39.332427,
+                            41.397383
+                        ],
+                        "ttfx_ms": [
+                            22810.337054000003,
+                            22348.830914000002,
+                            22748.218118
+                        ],
+                        "allocations": [
+                            8916487,
+                            8916487,
+                            8916487
+                        ]
+                    },
+                    "scenario_id": "dimension=5__n=1000__n_components=3__seed=42",
+                    "status": "ok",
+                    "params": {
+                        "n_components": 3,
+                        "dimension": 5,
+                        "n": 1000,
+                        "seed": 42
+                    }
+                }
+            ],
+            "experiment_id": "problem_specific/gaussian_mixture"
+        }
+    ]
+}
