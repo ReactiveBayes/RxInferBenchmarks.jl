@@ -1,5 +1,5 @@
 {
-    "generated_utc": "2026-12-14T11:18:15Z",
+    "generated_utc": "2026-12-14T14:30:32Z",
     "schema_version": 2,
     "hardware": [
         {
@@ -1901,6 +1901,16 @@
                     "last_seen_utc": "2026-12-14T11:16:50Z",
                     "rxinfer_version": "6.2.0",
                     "first_seen_utc": "2026-12-14T11:16:50Z",
+                    "run_count": 1,
+                    "sample_count": 3
+                },
+                {
+                    "fingerprint": "a4c46cf72011fb3b71e37e27e39bb1f95d41347c19ca7fd5cee91291155f61db",
+                    "julia_version": "1.12.7",
+                    "file": "rpi5-8gb/1.12/a4c46cf72011.json",
+                    "last_seen_utc": "2026-12-14T14:29:09Z",
+                    "rxinfer_version": "6.2.0",
+                    "first_seen_utc": "2026-12-14T14:29:09Z",
                     "run_count": 1,
                     "sample_count": 3
                 }
