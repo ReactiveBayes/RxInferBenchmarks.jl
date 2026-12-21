@@ -1,5 +1,5 @@
 {
-    "generated_utc": "2026-12-14T14:30:32Z",
+    "generated_utc": "2026-12-21T03:46:34Z",
     "schema_version": 2,
     "hardware": [
         {
@@ -1049,6 +1049,16 @@
                     "last_seen_utc": "2026-12-14T06:02:16Z",
                     "rxinfer_version": "6.2.0",
                     "first_seen_utc": "2026-12-14T06:02:16Z",
+                    "run_count": 1,
+                    "sample_count": 3
+                },
+                {
+                    "fingerprint": "42209324e3c6e3c61f7f027d09ad40f186a41e76111b6d9d4ad4d2c91016296c",
+                    "julia_version": "1.10.14",
+                    "file": "github-actions-ubuntu/1.10/42209324e3c6.json",
+                    "last_seen_utc": "2026-12-21T03:46:25Z",
+                    "rxinfer_version": "6.2.0",
+                    "first_seen_utc": "2026-12-21T03:46:25Z",
                     "run_count": 1,
                     "sample_count": 3
                 }
